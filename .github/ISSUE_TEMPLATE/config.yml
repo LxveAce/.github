@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability (private)
+    url: https://github.com/LxveAce/cyber-controller/security/advisories/new
+    about: Please report security issues privately, not as a public issue. See the repo's SECURITY.md.
+  - name: Question / discussion
+    url: https://github.com/LxveAce
+    about: For general questions, check the project README for community links (Discord / site) before opening an issue.
