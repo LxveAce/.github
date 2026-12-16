@@ -36,9 +36,9 @@ Examples of unacceptable behavior include:
 * Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
-These projects build defensive and offensive security tooling. Discussion of
-security techniques is welcome; using this community to coordinate real-world
-attacks, target non-consenting parties, or share others' private data is not.
+These projects include defensive and offensive security tools. You're welcome to
+discuss security techniques here. Don't coordinate real-world attacks, target
+people or systems without consent or share anyone else's private data.
 
 ## Enforcement Responsibilities
 
@@ -68,23 +68,12 @@ reporter of any incident.
 
 ## Enforcement Guidelines
 
-Community leaders will follow these Community Impact Guidelines in determining
-the consequences for any action they deem in violation of this Code of Conduct:
+Community leaders use these guidelines when deciding how to respond to a violation.
 
-**1. Correction** — Community Impact: Use of inappropriate language or other
-behavior deemed unprofessional. Consequence: A private, written warning.
-
-**2. Warning** — Community Impact: A violation through a single incident or
-series of actions. Consequence: A warning with consequences for continued
-behavior.
-
-**3. Temporary Ban** — Community Impact: A serious violation of community
-standards. Consequence: A temporary ban from any sort of interaction or public
-communication with the community.
-
-**4. Permanent Ban** — Community Impact: Demonstrating a pattern of violation of
-community standards. Consequence: A permanent ban from any sort of public
-interaction within the community.
+1. **Correction.** Inappropriate language or unprofessional conduct earns a private written warning.
+2. **Warning.** For a single incident or a series of violations, leaders issue a warning that explains what will happen if the behavior continues.
+3. **Temporary ban.** A serious violation means a temporary ban on all interaction or public communication with the community.
+4. **Permanent ban.** A pattern of violations means a permanent ban on public interaction with the community.
 
 ## Attribution
 

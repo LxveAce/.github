@@ -9,12 +9,12 @@ Closes #
 
 ## How I tested it
 <!-- Paste the commands and results. Say what you couldn't test. -->
-- [ ] Ran the project's test suite (paste the pass/fail summary)
-- [ ] Lint passed (`ruff` or the project linter)
+- [ ] I ran the project's tests and included the pass and fail counts
+- [ ] I ran `ruff` or the project linter and it passed
 - [ ] I tested device, flashing or serial changes on real hardware (list the board and firmware)
 
 ## Checklist
-- [ ] The change has one purpose and matches the surrounding style
+- [ ] The change has one purpose and follows the project's style
 - [ ] All safety and security checks stay in place
 - [ ] I updated the docs, README and changelog for changes users will see
 - [ ] No secrets, credentials, or personal data committed

@@ -5,7 +5,7 @@ If the repository has its own `CONTRIBUTING.md`, follow that file first.
 
 ## Before you start
 
-- Check the project's [issues](../../issues) and pull requests to see if someone is already working on it.
+- Search the project's [issues](../../issues) and pull requests for similar work.
 - Open an issue before starting a substantial bug fix or feature so we can agree on the approach.
 - **Report security issues privately.** Follow the repository's security policy
   (`SECURITY.md`) or use a GitHub private advisory. Do not open a public issue.
@@ -33,12 +33,12 @@ Keep destructive and RF features behind explicit, clearly labeled controls.
 
 ## Commit messages
 
-Use clear, present-tense messages (e.g. `fix(flash): correct S3 bootloader
-offset`). Reference the issue it closes (`Closes #123`).
+Describe the change in the present tense, as in `fix(flash): correct S3 bootloader offset`.
+If it closes an issue, include a reference such as `Closes #123`.
 
 ## Bug reports and feature requests
 
-Use the issue templates. Include the version, OS, hardware, steps to reproduce and logs.
+Use the issue templates and include the version, operating system and hardware. For bugs, add steps to reproduce the problem and logs with sensitive details removed.
 
 ## License
 
