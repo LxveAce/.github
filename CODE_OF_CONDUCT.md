@@ -81,4 +81,11 @@ This Code of Conduct is adapted from the [Contributor Covenant][homepage],
 version 2.1, available at
 https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.
 
+Coraline Ada Ehmke wrote the original Contributor Covenant. The Organization
+for Ethical Source [maintains it](https://www.contributor-covenant.org/adopt/)
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The Community Impact Guidelines draw on Mozilla's code of conduct enforcement ladder.
+This adaptation adds rules for security projects and describes how to report
+an incident here.
+
 [homepage]: https://www.contributor-covenant.org
