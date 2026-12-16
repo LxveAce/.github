@@ -6,18 +6,14 @@ labels: enhancement
 assignees: ''
 ---
 
-## The problem / motivation
-What are you trying to do, and what's getting in the way? "I'm always frustrated
-when..." works great.
+## What are you trying to do?
+Where do you get stuck?
 
-## Proposed solution
-What you'd like to happen.
+## What would you change?
+Describe how you'd like it to work. If you have a mockup, link or related issue, include it here.
 
-## Alternatives considered
-Any alternative approaches or workarounds you've thought about.
+## What else have you considered?
+Mention any workarounds you've tried or thought about.
 
-## Scope / hardware (if relevant)
-For device features: which board(s)/firmware(s) should this cover?
-
-## Additional context
-Mockups, links, related issues, anything else.
+## Which devices need this?
+For device features, list the boards and firmware versions.

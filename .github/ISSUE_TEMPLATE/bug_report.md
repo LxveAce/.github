@@ -6,17 +6,11 @@ labels: bug
 assignees: ''
 ---
 
-## Describe the bug
-A clear, concise description of what the bug is.
+## What went wrong?
+What did you see, and what did you expect instead?
 
-## To reproduce
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '...'
-3. See error
-
-## Expected behavior
-What you expected to happen instead.
+## How can I reproduce it?
+Start where you opened the app or ran the command. List the steps up to the point where it went wrong.
 
 ## Environment
 - Project + version (e.g. cyber-controller v1.5.0):
@@ -24,9 +18,7 @@ What you expected to happen instead.
 - Install method (installer / onefile exe / from source):
 - Hardware involved, if any (board + firmware, e.g. ESP32 Marauder):
 
-## Logs / screenshots
-Paste any error output, logs, or screenshots. Scrub anything sensitive
-(tokens, MACs you don't want public, personal data).
+## Logs and screenshots
+Remove tokens, personal data and any MAC addresses you want to keep private before posting. Include the error text, logs or a screenshot.
 
-## Additional context
-Anything else that might help.
+## Anything else that might help?
